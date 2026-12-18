@@ -124,9 +124,8 @@ credit-card-dashboard/
 
 ## 👩‍💻 Author
 
-**Sakshi Terdale**
+**Vighnesh Patil**
 
-GitHub: [Sakshi-Terdale](https://github.com/Sakshi-Terdale)
 
 ## 🙏 Acknowledgement
 
